@@ -1,4 +1,4 @@
-use crate::components::{Cat, Doorbell, Echo, ExpandBox, Wireguard};
+use crate::components::{Cat, Doorbell, Echo, ExpandBox, Wireguard, Files};
 use dioxus::prelude::*;
 
 const HOME_ICON: Asset = asset!("/assets/house.svg");
@@ -21,9 +21,11 @@ pub fn Home() -> Element {
         div {
             ExpandBox { title: "Doorbell 📸", persistence_key: "doorbell", Doorbell {} }
 
-            ExpandBox { title: "Home Network 🔗", persistence_key: "home_network", HomeNetwork {} }
-
             ExpandBox { title: "VPN 🔒", persistence_key: "vpn", Vpn {} }
+
+            ExpandBox { title: "Files 🗂️", persistence_key: "files", Files {} }
+
+            ExpandBox { title: "Home Network 🔗", persistence_key: "home_network", HomeNetwork {} }
 
             Cat {}
         }
@@ -37,11 +39,6 @@ pub fn HomeNetwork() -> Element {
             a { href: "http://192.168.1.1", "📡 Basement Router" }
             a { href: "http://192.168.1.2", "📡 Upstairs Router" }
             a { href: "http://192.168.8.1", "📡 Radio Router" }
-
-            a { href: "http://192.168.1.16/login.asp", "📸 Doorbell" }
-
-            // TODO: Immich setup guide?
-            a { href: "http://127.0.0.1:8080/", "🖼️ Photos" }
         }
     }
 }

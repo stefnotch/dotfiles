@@ -18,3 +18,6 @@ pub use qrcode::QrCode;
 
 mod cat;
 pub use cat::Cat;
+
+mod files;
+pub use files::Files;
