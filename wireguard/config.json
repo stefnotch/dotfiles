@@ -21,6 +21,18 @@
       "group": "edi",
       "publicKey": "ysL8WmPBob97vdlj4yx8vtrp7UQ3kouHjkrNOrjaHjo=",
       "id": 2
+    },
+    {
+      "name": "Meow Phone",
+      "group": "meow",
+      "publicKey": "4538UONWfkWuxKImvK7gsgS2c5qSvRMoWOQag5qeEjE=",
+      "id": 4
+    },
+    {
+      "name": "Meow PC",
+      "group": "meow",
+      "publicKey": "jV/JjSQ2F0y+o8AUNAb0day2Ad4SaRYd8j8ZHj4SfXE=",
+      "id": 5
     }
   ]
 }
