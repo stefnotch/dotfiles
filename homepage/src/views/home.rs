@@ -8,8 +8,7 @@ const HOME_ICON: Asset = asset!("/assets/house.svg");
 #[component]
 pub fn Home() -> Element {
     rsx! {
-        h1 {
-            class: "title",
+        h1 { class: "title",
             img {
                 src: HOME_ICON,
                 alt: "Home Icon",

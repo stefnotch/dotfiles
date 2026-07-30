@@ -16,10 +16,6 @@ pub fn QrCode(data: Vec<u8>) -> Element {
     let svg_src = format!("data:image/svg+xml,{encoded}");
 
     rsx! {
-        img {
-            src: svg_src,
-            alt: "QR Code",
-            style: "border: 0",
-        }
+        img { src: svg_src, alt: "QR Code", style: "border: 0" }
     }
 }

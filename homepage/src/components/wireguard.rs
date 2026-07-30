@@ -84,11 +84,7 @@ fn DownloadTextFile(text: String, filename: String, children: Element) -> Elemen
         .to_string();
     let href = format!("data:text/plain,{encoded}");
     rsx! {
-        a {
-            href: "{href}",
-            download: "{filename}",
-            {children}
-        }
+        a { href: "{href}", download: "{filename}", {children} }
     }
 }
 

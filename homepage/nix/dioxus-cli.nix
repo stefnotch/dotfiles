@@ -17,7 +17,7 @@
 
 rustPlatform.buildRustPackage (finalAttrs: {
   pname = "dioxus-cli";
-  version = "0.8.0-alpha.0";
+  version = "0.8.0-alpha.1";
 
   src = fetchCrate {
     pname = "dioxus-cli";

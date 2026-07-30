@@ -95,3 +95,18 @@ button:disabled {
         padding-bottom: 0;
     }
 }
+
+dl {
+    margin: 0;
+    padding: 0;
+}
+
+dl.select-list dt {
+    user-select: none;
+    /*slightly different styling for the font and text, it is conceptually a heading */
+    font-weight: bold;
+}
+
+dl.select-list dd {
+    user-select: all;
+}
