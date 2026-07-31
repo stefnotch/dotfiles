@@ -41,12 +41,12 @@
           rustDistribution = fnx.toolchainOf {
             channel = "stable";
             date = null; # or "2026-02-24";
-            sha256 = "sha256-OATSZm98Es5kIFuqaba+UvkQtFsVgJEBMmS+t6od5/U=";
+            sha256 = "sha256-A1abGIbOtcBSdrUMhDGrER3pRM1hQP4fp9gh3Y4PKc8=";
           };
           rustDistributionWasm = fnx.targets.wasm32-unknown-unknown.toolchainOf {
             channel = "stable";
             date = null; # or "2026-02-24";
-            sha256 = "sha256-OATSZm98Es5kIFuqaba+UvkQtFsVgJEBMmS+t6od5/U=";
+            sha256 = "sha256-A1abGIbOtcBSdrUMhDGrER3pRM1hQP4fp9gh3Y4PKc8=";
           };
 
           rustToolchain = fnx.combine [
