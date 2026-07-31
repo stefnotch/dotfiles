@@ -24,6 +24,7 @@
         # Disable Wifi, we're always on LAN
         "wl"
     ];
+    kernelModules = [ "applesmc" ];
     # Turn off screen after 60s in console
     kernelParams = [ "consoleblank=60" ];
   };
