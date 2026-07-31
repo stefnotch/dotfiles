@@ -15,9 +15,13 @@
         "deadtime" = "120"; # timeout after 2 hours
 
         # For the Apple devices at home ;w;
-        "vfs objects" = "catia fruit streams_xattr";
+        "vfs objects" = "catia fruit streams_xattr recycle";
         "fruit:metadata" = "stream";
         "fruit:resource" = "stream";
+        "recycle:repository" = ".recycle";
+        "recycle:keeptree" = "yes";
+        "recycle:versions" = "yes";
+
       };
       "shared" = {
         "valid users" = "homeserver";
