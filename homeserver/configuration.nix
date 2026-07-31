@@ -24,7 +24,9 @@
         # Disable Wifi, we're always on LAN
         "wl"
     ];
-    kernelModules = [ "applesmc" ];
+    # The MacBook battery is already configured to only charge partially
+    # That is stored somewhere in the hardware
+
     # Turn off screen after 60s in console
     kernelParams = [ "consoleblank=60" ];
   };
