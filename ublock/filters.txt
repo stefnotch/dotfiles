@@ -1,0 +1,8 @@
+# Block the "sign in with Google" popup
+||accounts.google.com/gsi/iframe/select?client_id=*.apps.googleusercontent.com
+
+# Block audio
+weebcentral.com##+js(set, AudioContext, undefined)
+
+# Make the subtitles on ORF 1 Live bigger
+on.orf.at##.bitmovin-player-subtitle-container .bmpui-ui-subtitle-label p:style(font-size: 30px !important)
