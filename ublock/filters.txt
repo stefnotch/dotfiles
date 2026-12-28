@@ -5,4 +5,5 @@
 weebcentral.com##+js(set, AudioContext, undefined)
 
 # Make the subtitles on ORF 1 Live bigger
-on.orf.at##.bitmovin-player-subtitle-container .bmpui-ui-subtitle-label p:style(font-size: 30px !important)
+on.orf.at##.bitmovin-player-subtitle-container .bmpui-ui-subtitle-label p:style(font-size: 40px !important; padding: 2px 1em 10px 1em !important)
+
